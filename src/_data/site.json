@@ -5,10 +5,21 @@
   "courriel": "editions@typophilia.fr",
   "courriel2": "epjd@typophilia.fr",
   "menu": [
-    { "titre": "Livres", "url": "/livres/" },
-    { "titre": "Journal•ia", "url": "/journalia/" },
-    { "titre": "La maison", "url": "/edition-typophilia/" },
-    { "titre": "Orthotypographie", "url": "/orthotypographie/" },
-    { "titre": "Contact", "url": "/contact/" }
+    {
+      "titre": "Livres",
+      "url": "/livres/"
+    },
+    {
+      "titre": "Journal•ia",
+      "url": "/journalia/"
+    },
+    {
+      "titre": "La maison",
+      "url": "/edition-typophilia/"
+    },
+    {
+      "titre": "Contact",
+      "url": "/contact/"
+    }
   ]
 }
