@@ -50,14 +50,14 @@
           "sousTitre": "Le carnet archéo",
           "lien": "https://www.amazon.fr/dp/B0HMYLBVJY",
           "format": "Broché",
-          "couverture": ""
+          "couverture": "/medias/couverture-field-recording-notebook.jpg"
         },
         {
           "titre": "La Herse",
           "sousTitre": "Mots croisés bibliques — 50 grilles pour lecteurs assidus de la Bible",
           "lien": "https://www.amazon.fr/dp/B0HVVCVWZ3",
           "format": "Broché",
-          "couverture": ""
+          "couverture": "/medias/couverture-la-herse.jpg"
         }
       ]
     }
