@@ -7,77 +7,37 @@
         {
           "titre": "Le Comité",
           "sousTitre": "",
-          "couverture": "",
-          "formats": [
-            {
-              "format": "Broché",
-              "lien": "https://www.amazon.fr/dp/2959274288"
-            },
-            {
-              "format": "Kindle",
-              "lien": ""
-            }
-          ]
+          "lien": "https://www.amazon.fr/dp/2959274288",
+          "format": "Broché · Kindle",
+          "couverture": ""
         },
         {
           "titre": "Kosm 144",
           "sousTitre": "",
-          "couverture": "",
-          "formats": [
-            {
-              "format": "Broché",
-              "lien": "https://www.amazon.fr/dp/295927427X"
-            },
-            {
-              "format": "Kindle",
-              "lien": ""
-            }
-          ]
+          "lien": "https://www.amazon.fr/dp/295927427X",
+          "format": "Broché · Kindle",
+          "couverture": ""
         },
         {
           "titre": "Opération EZ-39",
           "sousTitre": "",
-          "couverture": "",
-          "formats": [
-            {
-              "format": "Broché",
-              "lien": "https://www.amazon.fr/dp/2959274253"
-            },
-            {
-              "format": "Kindle",
-              "lien": ""
-            }
-          ]
+          "lien": "https://www.amazon.fr/dp/2959274253",
+          "format": "Broché · Kindle",
+          "couverture": ""
         },
         {
           "titre": "La Mort de Marcius",
           "sousTitre": "Nouvelle de science-fiction",
-          "couverture": "",
-          "formats": [
-            {
-              "format": "Broché",
-              "lien": ""
-            },
-            {
-              "format": "Kindle",
-              "lien": "https://www.amazon.fr/dp/B0HV977VFV"
-            }
-          ]
+          "lien": "https://www.amazon.fr/dp/B0HV977VFV",
+          "format": "Broché · Kindle",
+          "couverture": ""
         },
         {
           "titre": "Biomec",
           "sousTitre": "Nouvelle de science-fiction",
-          "couverture": "",
-          "formats": [
-            {
-              "format": "Broché",
-              "lien": ""
-            },
-            {
-              "format": "Kindle",
-              "lien": "https://www.amazon.fr/dp/B0HV9F2TTQ"
-            }
-          ]
+          "lien": "https://www.amazon.fr/dp/B0HV9F2TTQ",
+          "format": "Broché · Kindle",
+          "couverture": ""
         }
       ]
     },
@@ -88,24 +48,16 @@
         {
           "titre": "Field Recording Notebook",
           "sousTitre": "Le carnet archéo",
-          "couverture": "",
-          "formats": [
-            {
-              "format": "Broché",
-              "lien": "https://www.amazon.fr/dp/B0HMYLBVJY"
-            }
-          ]
+          "lien": "https://www.amazon.fr/dp/B0HMYLBVJY",
+          "format": "Broché",
+          "couverture": ""
         },
         {
           "titre": "La Herse",
           "sousTitre": "Mots croisés bibliques — 50 grilles pour lecteurs assidus de la Bible",
-          "couverture": "",
-          "formats": [
-            {
-              "format": "Broché",
-              "lien": "https://www.amazon.fr/dp/B0HVVCVWZ3"
-            }
-          ]
+          "lien": "https://www.amazon.fr/dp/B0HVVCVWZ3",
+          "format": "Broché",
+          "couverture": ""
         }
       ]
     }

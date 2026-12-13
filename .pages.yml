@@ -62,17 +62,12 @@ content:
               - name: sousTitre
                 label: Sous-titre
                 type: string
-              - name: formats
-                label: Formats et liens Amazon
-                type: object
-                list: true
-                fields:
-                  - name: format
-                    label: Format (Broché, Kindle…)
-                    type: string
-                  - name: lien
-                    label: Lien Amazon
-                    type: string
+              - name: lien
+                label: Lien Amazon
+                type: string
+              - name: format
+                label: Format (Broché, Kindle…)
+                type: string
               - name: couverture
                 label: Couverture
                 type: image
