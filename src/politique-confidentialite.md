@@ -7,7 +7,7 @@ Le site typophilia.fr n’a ni compte client ni paiement, et il ne dépose aucun
 
 ## Newsletter
 
-Si vous vous inscrivez à la newsletter, votre adresse de courriel est transmise à Brevo (Sendinblue SAS, 106 boulevard Haussmann, 75008 Paris, France), qui gère l’envoi pour notre compte. Elle sert uniquement à vous envoyer la newsletter. L’inscription est confirmée par un courriel (double confirmation), et chaque envoi contient un lien de désinscription. Le formulaire charge un script fourni par Brevo. Vous pouvez demander l’accès à vos données ou leur suppression en écrivant à [editions@typophilia.fr](mailto:editions@typophilia.fr).
+Si vous vous inscrivez à la newsletter, votre adresse de courriel est transmise à Brevo (Sendinblue SAS, 106 boulevard Haussmann, 75008 Paris, France), qui gère l’envoi pour notre compte. Elle sert uniquement à vous envoyer la newsletter. L’inscription est confirmée par un courriel (double confirmation), et chaque envoi contient un lien de désinscription. Vous pouvez demander l’accès à vos données ou leur suppression en écrivant à [editions@typophilia.fr](mailto:editions@typophilia.fr).
 
 ## Journaux techniques
 

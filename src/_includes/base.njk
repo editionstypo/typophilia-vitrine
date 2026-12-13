@@ -46,18 +46,33 @@
   </script>
   {% if brevo %}
   <script>
-    window.LOCALE = "fr";
-    window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "Cette adresse ne semble pas valide. Vérifiez-la et réessayez.";
-    window.REQUIRED_ERROR_MESSAGE = "Vous devez renseigner ce champ.";
-    window.GENERIC_INVALID_MESSAGE = "Cette adresse ne semble pas valide. Vérifiez-la et réessayez.";
-    window.REQUIRED_CODE_ERROR_MESSAGE = "Veuillez choisir un code pays";
-    window.INVALID_NUMBER = window.GENERIC_INVALID_MESSAGE;
-    window.INVALID_DATE = "Veuillez saisir une date valide";
-    window.REQUIRED_MULTISELECT_MESSAGE = "Veuillez choisir au moins une option";
-    window.translation = { common: { selectedList: "{quantity} liste sélectionnée", selectedLists: "{quantity} listes sélectionnées", selectedOption: "{quantity} sélectionné", selectedOptions: "{quantity} sélectionnés" } };
-    var AUTOHIDE = Boolean(0);
+    document.querySelectorAll(".lettre form").forEach(function (form) {
+      var boite = form.closest(".lettre");
+      var ok = boite.querySelector(".succes"), ko = boite.querySelector(".erreur"), err = boite.querySelector(".entry__error");
+      var bouton = form.querySelector("button");
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        ok.classList.remove("sib-form-message-panel--active");
+        ko.classList.remove("sib-form-message-panel--active");
+        err.textContent = "";
+        bouton.disabled = true; bouton.textContent = "Envoi…";
+        fetch(form.action + (form.action.indexOf("?") < 0 ? "?" : "&") + "isAjax=1", { method: "POST", body: new FormData(form) })
+          .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+          .then(function (d) {
+            if (d && d.success) {
+              ok.classList.add("sib-form-message-panel--active");
+              form.reset();
+            } else {
+              var m = d && d.errors && (d.errors.EMAIL || Object.values(d.errors)[0]);
+              if (m) { err.textContent = "Cette adresse ne semble pas valide. Vérifiez-la et réessayez."; }
+              else { ko.classList.add("sib-form-message-panel--active"); }
+            }
+          })
+          .catch(function () { ko.classList.add("sib-form-message-panel--active"); })
+          .finally(function () { bouton.disabled = false; bouton.textContent = "S'inscrire"; });
+      });
+    });
   </script>
-  <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
   {% endif %}
 </body>
 </html>
