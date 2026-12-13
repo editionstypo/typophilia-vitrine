@@ -2,18 +2,18 @@
   "groupes": [
     {
       "titre": "L'Algonaute",
-      "intro": "Cinq nouvelles de science-fiction indépendantes, à lire dans l'ordre que l'on veut.",
+      "intro": "Des nouvelles de science-fiction indépendantes, à lire dans l'ordre que l'on veut.",
       "livres": [
         {
           "titre": "Biomec",
-          "sousTitre": "Nouvelle de science-fiction",
+          "sousTitre": "",
           "lien": "https://www.amazon.fr/dp/B0HV9F2TTQ",
           "format": "Broché · Kindle",
           "couverture": "/medias/couverture-algonaute-biomec.jpg"
         },
         {
           "titre": "La Mort de Marcius",
-          "sousTitre": "Nouvelle de science-fiction",
+          "sousTitre": "",
           "lien": "https://www.amazon.fr/dp/B0HV977VFV",
           "format": "Broché · Kindle",
           "couverture": "/medias/couverture-algonaute-marcius.jpg"

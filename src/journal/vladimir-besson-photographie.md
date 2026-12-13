@@ -5,7 +5,7 @@ image: "/medias/Vlad.jpg"
 rubrique: "Entretien"
 ---
 
-*Autodidacte passionné, Vlad a développé un langage photographique unique, marqué par une exploration constante des possibilités techniques et esthétiques de la photographie. Son œuvre, nourrie par ses influences musicales et cinématographiques, s'inscrit dans une tradition d'avant-garde qui cherche à repousser les limites de l'image fixe. Pourquoi s'entretenir avec un photographe ? Parce qu’à l’heure où l'intelligence artificielle redéfinit les contours de la création artistique, on se doit de rappeler que quand le procédé photographique est apparu, il a, en son temps, bouleversé les croyances et les habitus artistiques. Ce dialogue interdisciplinaire est sans doute plus utile que jamais.*
+*Autodidacte passionné, Vladimir a développé un langage photographique unique, marqué par une exploration constante des possibilités techniques et esthétiques de la photographie. Son œuvre, nourrie par ses influences musicales et cinématographiques, s'inscrit dans une tradition d'avant-garde qui cherche à repousser les limites de l'image fixe. Pourquoi s'entretenir avec un photographe ? Parce qu’à l’heure où l'intelligence artificielle redéfinit les contours de la création artistique, on se doit de rappeler que quand le procédé photographique est apparu, il a, en son temps, bouleversé les croyances et les habitus artistiques. Ce dialogue interdisciplinaire est sans doute plus utile que jamais.*
 
 **¤ Vladimir Besson tu es photographe, est-ce que tu fais des photos ou est-ce que tu fais de la photo ?**
 
