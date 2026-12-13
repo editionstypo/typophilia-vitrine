@@ -1,0 +1,80 @@
+# Configuration de l'éditeur Pages CMS (https://pagescms.org)
+media:
+  input: src/medias
+  output: /medias
+
+content:
+  - name: journal
+    label: Journal•ia
+    type: collection
+    path: src/journal
+    filename: "{primary}.md"
+    view:
+      fields: [title, date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: date
+        label: Date de publication
+        type: date
+        required: true
+      - name: image
+        label: Image d'illustration
+        type: image
+      - name: body
+        label: Texte
+        type: rich-text
+
+  - name: livres
+    label: Livres
+    type: file
+    path: src/_data/livres.json
+    fields:
+      - name: groupes
+        label: Rubriques
+        type: object
+        list: true
+        fields:
+          - name: titre
+            label: Nom de la rubrique
+            type: string
+          - name: intro
+            label: Présentation
+            type: text
+          - name: livres
+            label: Livres
+            type: object
+            list: true
+            fields:
+              - name: titre
+                label: Titre
+                type: string
+              - name: sousTitre
+                label: Sous-titre
+                type: string
+              - name: lien
+                label: Lien Amazon
+                type: string
+              - name: format
+                label: Format (Broché, Kindle…)
+                type: string
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: src
+    fields:
+      - name: title
+        label: Titre
+        type: string
+      - name: description
+        label: Description pour Google
+        type: text
+      - name: body
+        label: Texte
+        type: rich-text

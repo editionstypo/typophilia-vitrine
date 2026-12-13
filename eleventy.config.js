@@ -1,0 +1,25 @@
+export default function (eleventyConfig) {
+  eleventyConfig.addPassthroughCopy("src/css");
+  eleventyConfig.addPassthroughCopy("src/fonts");
+  eleventyConfig.addPassthroughCopy("src/medias");
+  eleventyConfig.addPassthroughCopy({ "src/static": "/" });
+
+  eleventyConfig.addCollection("billets", (api) =>
+    api.getFilteredByGlob("src/journal/*.md").sort((a, b) => b.date - a.date)
+  );
+
+  const mois = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+  eleventyConfig.addFilter("dateFr", (d) => {
+    const x = new Date(d);
+    return `${x.getUTCDate()} ${mois[x.getUTCMonth()]} ${x.getUTCFullYear()}`;
+  });
+  eleventyConfig.addFilter("dateIso", (d) => new Date(d).toISOString().slice(0, 10));
+  eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
+  eleventyConfig.addFilter("annee", () => new Date().getFullYear());
+
+  return {
+    dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },
+    markdownTemplateEngine: "njk",
+    htmlTemplateEngine: "njk",
+  };
+}

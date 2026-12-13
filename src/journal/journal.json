@@ -1,0 +1,5 @@
+{
+  "layout": "billet.njk",
+  "permalink": "/{{ page.fileSlug }}/",
+  "tags": []
+}

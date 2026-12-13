@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.nom }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="preload" href="/fonts/jost-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <a class="marque" href="/">TYPOPHILIA</a>
+    <nav aria-label="Menu principal">
+      <ul>
+        {% for l in site.menu %}<li><a href="{{ l.url }}"{% if page.url.startsWith(l.url) %} aria-current="page"{% endif %}>{{ l.titre }}</a></li>{% endfor %}
+      </ul>
+    </nav>
+  </header>
+  <main id="contenu">
+    {{ content | safe }}
+  </main>
+  <footer class="pied">
+    <p>© Éditions TYPOPHILIA {{ "" | annee }} · <a href="mailto:{{ site.courriel }}">{{ site.courriel }}</a></p>
+    <p><a href="/mentions-legales/">Mentions légales</a> · <a href="/politique-confidentialite/">Confidentialité</a> · <a href="/tapuscrits/">Tapuscrits</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "nom": "Éditions TYPOPHILIA",
+  "description": "Éditions TYPOPHILIA : nouvelles de science-fiction, carnets et livres conçus avec l'IA, disponibles sur Amazon. Journal•ia, le carnet de la maison.",
+  "url": "https://www.typophilia.fr",
+  "courriel": "editions@typophilia.fr",
+  "courriel2": "epjd@typophilia.fr",
+  "menu": [
+    { "titre": "Livres", "url": "/livres/" },
+    { "titre": "Journal•ia", "url": "/journalia/" },
+    { "titre": "La maison", "url": "/edition-typophilia/" },
+    { "titre": "Orthotypographie", "url": "/orthotypographie/" },
+    { "titre": "Contact", "url": "/contact/" }
+  ]
+}

@@ -1,0 +1,10 @@
+---
+layout: base.njk
+---
+<article class="texte billet">
+  <p class="surtitre"><a href="/journalia/">Journal•ia</a> · <time datetime="{{ page.date | dateIso }}">{{ page.date | dateFr }}</time></p>
+  <h1>{{ title }}</h1>
+  {% if image %}<img class="une" src="{{ image }}" alt="">{% endif %}
+  {{ content | safe }}
+  <p class="retour"><a href="/journalia/">← Tous les billets</a></p>
+</article>
