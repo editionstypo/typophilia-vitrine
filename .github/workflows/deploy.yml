@@ -21,6 +21,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        env:
+          # Adresse de test editionstypo.github.io/typophilia-vitrine/ ; mettre "/" une fois typophilia.fr branché
+          PATH_PREFIX: /typophilia-vitrine/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
