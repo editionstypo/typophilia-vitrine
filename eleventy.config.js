@@ -24,6 +24,7 @@ export default function (eleventyConfig) {
   });
   const version = Date.now().toString(36);
   eleventyConfig.addGlobalData("version", version);
+  eleventyConfig.addGlobalData("versionTest", (process.env.PATH_PREFIX || "/") !== "/");
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   eleventyConfig.addFilter("annee", () => new Date().getFullYear());
 
