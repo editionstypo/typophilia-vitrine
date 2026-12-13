@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 title: Accueil
+brevo: true
 description: "Éditions TYPOPHILIA : nouvelles de science-fiction, carnets et livres conçus avec l'IA, disponibles sur Amazon."
 ---
 <div class="accueil">
@@ -17,5 +18,6 @@ description: "Éditions TYPOPHILIA : nouvelles de science-fiction, carnets et li
     <h2 class="titre-colonne"><a href="/journalia/">Articles</a></h2>
     {% for b in collections.billets | head(4) %}{% include "carte-billet.njk" %}{% endfor %}
     <p class="tout"><a href="/journalia/">Tous les articles →</a></p>
+    {% include "newsletter.njk" %}
   </section>
 </div>

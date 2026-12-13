@@ -109,3 +109,23 @@ hr { border: 0; border-top: 1px solid var(--filet); margin: 2rem 0; }
 .icone-bas img { width: 26px; height: auto; display: block; }
 .page { margin-left: 44px; }
 .format a { text-decoration: none; } .format a:hover { text-decoration: underline; }
+
+/* Newsletter (formulaire Brevo) */
+.lettre { margin-top: 2rem; border: 2px solid var(--encre); padding: 1.25rem; text-align: left; }
+.lettre-titre { font-weight: 800; text-transform: uppercase; font-size: 1.4rem; margin: 0 0 .25rem; }
+.lettre-texte { margin: 0 0 1rem; font-size: .95rem; }
+.lettre label { display: block; font-size: .8rem; font-weight: 500; margin-bottom: .3rem; }
+.lettre-ligne { display: flex; flex-wrap: wrap; gap: .5rem; }
+.lettre input.input { flex: 1 1 12rem; min-width: 0; font: inherit; padding: .55rem .7rem; border: 1px solid var(--encre); border-radius: 0; background: #fff; }
+.lettre button { font: 600 .9rem/1 "Jost", sans-serif; text-transform: uppercase; letter-spacing: .04em; padding: .65rem 1.1rem; border: 0; background: var(--encre); color: #fff; cursor: pointer; }
+.lettre button:hover { background: #333; }
+.lettre-note { font-size: .75rem; color: var(--gris); margin: .75rem 0 0; }
+.lettre .input--hidden { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.lettre .entry__error { color: #a40000; font-size: .8rem; }
+.lettre .entry__error:empty { display: none; }
+.sib-form-message-panel { display: none; padding: .75rem 1rem; margin-bottom: 1rem; font-size: .9rem; border: 1px solid; }
+.sib-form-message-panel--active { display: block; }
+.message.succes { border-color: #13804a; background: #e7faf0; color: #0b4d2b; }
+.message.erreur { border-color: #a40000; background: #ffeded; color: #661d1d; }
+.sib-hide-loader-icon { display: none; }
+.page-lettre .lettre-titre { display: none; }

@@ -34,7 +34,7 @@
   </main>
   <footer class="pied">
     <p>© Éditions TYPOPHILIA {{ "" | annee }} · <a href="mailto:{{ site.courriel }}">{{ site.courriel }}</a></p>
-    <p><a href="/contact/">Nous contacter</a> · <a href="/politique-confidentialite/">Politique de confidentialité</a> · <a href="/mentions-legales/">Mentions légales</a></p>
+    <p><a href="/newsletter/">Newsletter</a> · <a href="/contact/">Nous contacter</a> · <a href="/politique-confidentialite/">Politique de confidentialité</a> · <a href="/mentions-legales/">Mentions légales</a></p>
   </footer>
   </div>
   <script>
@@ -43,5 +43,20 @@
       this.setAttribute("aria-expanded", o); this.textContent = o ? "‹" : "›";
     });
   </script>
+  {% if brevo %}
+  <script>
+    window.LOCALE = "fr";
+    window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "Cette adresse ne semble pas valide. Vérifiez-la et réessayez.";
+    window.REQUIRED_ERROR_MESSAGE = "Vous devez renseigner ce champ.";
+    window.GENERIC_INVALID_MESSAGE = "Cette adresse ne semble pas valide. Vérifiez-la et réessayez.";
+    window.REQUIRED_CODE_ERROR_MESSAGE = "Veuillez choisir un code pays";
+    window.INVALID_NUMBER = window.GENERIC_INVALID_MESSAGE;
+    window.INVALID_DATE = "Veuillez saisir une date valide";
+    window.REQUIRED_MULTISELECT_MESSAGE = "Veuillez choisir au moins une option";
+    window.translation = { common: { selectedList: "{quantity} liste sélectionnée", selectedLists: "{quantity} listes sélectionnées", selectedOption: "{quantity} sélectionné", selectedOptions: "{quantity} sélectionnés" } };
+    var AUTOHIDE = Boolean(0);
+  </script>
+  <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+  {% endif %}
 </body>
 </html>
