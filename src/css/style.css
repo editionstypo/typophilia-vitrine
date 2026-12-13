@@ -94,3 +94,17 @@ hr { border: 0; border-top: 1px solid var(--filet); margin: 2rem 0; }
   .entete ul { gap: .25rem 1.25rem; }
 }
 .extrait a { white-space: nowrap; }
+
+/* Barre latérale noire, comme sur l'ancien site */
+.barre { position: fixed; top: 0; left: 0; bottom: 0; width: 44px; background: #000; color: #fff; z-index: 20; display: flex; flex-direction: column; align-items: stretch; transition: width .2s; overflow: hidden; }
+.barre.ouverte { width: 200px; }
+.deplier { background: none; border: 1px solid #fff; color: #fff; width: 24px; height: 24px; border-radius: 50%; margin: 12px 10px 24px; cursor: pointer; font: 600 16px/1 "Jost", sans-serif; padding: 0; }
+.barre ul { list-style: none; margin: 0; padding: 0; }
+.barre li a { display: flex; align-items: center; gap: 14px; padding: 10px 12px; text-decoration: none; white-space: nowrap; }
+.barre li a img { width: 20px; height: 20px; flex: none; }
+.barre li a span { opacity: 0; transition: opacity .15s; font-weight: 500; text-transform: uppercase; font-size: .85rem; }
+.barre.ouverte li a span { opacity: 1; }
+.barre li a:hover, .barre li a[aria-current="page"] { background: #222; }
+.icone-bas { margin-top: auto; padding: 14px 9px; }
+.icone-bas img { width: 26px; height: auto; display: block; }
+.page { margin-left: 44px; }

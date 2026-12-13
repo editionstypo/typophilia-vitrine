@@ -7,23 +7,23 @@
   "menu": [
     {
       "titre": "Accueil",
-      "url": "/"
+      "url": "/",
+      "icone": "house-solid.svg"
     },
     {
-      "titre": "Livres",
-      "url": "/livres/"
+      "titre": "Catalogue",
+      "url": "/catalogue/",
+      "icone": "book-open-solid.svg"
     },
     {
       "titre": "Journal•ia",
-      "url": "/journalia/"
+      "url": "/journalia/",
+      "icone": "newspaper-solid.svg"
     },
     {
       "titre": "Typophilia",
-      "url": "/edition-typophilia/"
-    },
-    {
-      "titre": "Contact",
-      "url": "/contact/"
+      "url": "/edition-typophilia/",
+      "icone": "circle-info-solid.svg"
     }
   ]
 }
