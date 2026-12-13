@@ -108,3 +108,4 @@ hr { border: 0; border-top: 1px solid var(--filet); margin: 2rem 0; }
 .icone-bas { margin-top: auto; padding: 14px 9px; }
 .icone-bas img { width: 26px; height: auto; display: block; }
 .page { margin-left: 44px; }
+.format a { text-decoration: none; } .format a:hover { text-decoration: underline; }

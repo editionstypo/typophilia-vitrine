@@ -1,8 +1,10 @@
+{%- set principal = "" -%}
+{%- for f in l.formats -%}{%- if f.lien and not principal -%}{%- set principal = f.lien -%}{%- endif -%}{%- endfor -%}
 <li class="livre">
-  <a href="{{ l.lien }}" rel="noopener">
+  <a href="{{ principal }}" rel="noopener">
     {% if l.couverture %}<img class="couverture" src="{{ l.couverture }}" alt="Couverture de {{ l.titre }}" loading="lazy">{% else %}<span class="couverture vide"><span>{{ l.titre }}</span></span>{% endif %}
     <span class="titre-livre">{{ l.titre }}</span>
   </a>
   {% if l.sousTitre %}<span class="sous-titre">{{ l.sousTitre }}</span>{% endif %}
-  <span class="format">{{ l.format }} · Amazon</span>
+  <span class="format">{% for f in l.formats %}{% if f.lien %}<a href="{{ f.lien }}" rel="noopener">{{ f.format }}</a>{% else %}{{ f.format }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %} · Amazon</span>
 </li>
