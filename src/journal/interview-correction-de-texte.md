@@ -2,6 +2,7 @@
 title: "La ligne correctrice"
 date: "2024-04-03"
 image: "/medias/melany.jpg"
+rubrique: "Entretien"
 ---
 
 ### **Interview de Mélany Bigot - Sniper des fautes d'orthographe**

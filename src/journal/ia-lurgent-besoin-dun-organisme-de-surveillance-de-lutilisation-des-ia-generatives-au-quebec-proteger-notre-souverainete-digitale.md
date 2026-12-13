@@ -2,6 +2,7 @@
 title: "L’urgent besoin d’un organisme de surveillance de l’utilisation des IA génératives au Québec : Protéger notre souveraineté digitale"
 date: "2024-07-12"
 image: "/medias/Firefly-gigantic-mining-machine-liminal-atmosphear-BW-photo-3191-2.jpg"
+rubrique: "Article"
 ---
 
 *Dans une lettre ouverte aux grands médias québécois, l’auteur et artiste américain Tim Boucher met en garde et alerte de notre ignorance et de notre vulnérabilité face aux puissances de la Tech et de leurs IA. Le besoin d’institutions de régulations et de contrôle se fait plus pressant que jamais.*

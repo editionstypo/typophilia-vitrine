@@ -4,12 +4,7 @@ title: Journal•ia
 description: "Journal•ia, le carnet des Éditions TYPOPHILIA : typographie, langue, édition et intelligence artificielle."
 permalink: /journalia/
 ---
-<article class="texte">
-  <h1>Journal•ia</h1>
-  <p class="chapeau">Le carnet de la maison : typographie, langue, édition et intelligence artificielle.</p>
-  <ul class="liste-billets">
-    {% for b in collections.billets %}
-    <li><a href="{{ b.url }}">{{ b.data.title }}</a> <time datetime="{{ b.date | dateIso }}">{{ b.date | dateFr }}</time></li>
-    {% endfor %}
-  </ul>
-</article>
+<h1 class="grand-titre">Journal•ia</h1>
+<div class="grille-billets">
+  {% for b in collections.billets %}{% include "carte-billet.njk" %}{% endfor %}
+</div>

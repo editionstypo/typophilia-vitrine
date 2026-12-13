@@ -2,6 +2,7 @@
 title: "LA COMÉDIE DU LIVRE, 39e !"
 date: "2024-06-11"
 image: "/medias/39e-Comedie.jpg"
+rubrique: "Évènement"
 ---
 
 *Typophilia s’est rendue à la 39e Comédie du livre, où, sur la magnifique place du Peyrou, s’est notamment remis le 50e Grand prix de l’imaginaire. Des invités de marque : Alain Damasio et les éditions du Bélial’ pour une programmation résolument S-F, dans les intentions en tout cas.*

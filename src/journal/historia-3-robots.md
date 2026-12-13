@@ -2,6 +2,7 @@
 title: "HistorIA #3"
 date: "2024-10-15"
 image: "/medias/Firefly-Un-automate-chanteur-et-danseur-qui-ressemble-a-un-homme-dans-la-chine-antique-atmosphere-l-1.jpg"
+rubrique: "Article"
 ---
 
 Le *Vrai classique du vide parfait* raconte que, des siècles avant notre ère commune, tandis que le roi Zhou Mu Wang parcourait les contrées reculées de l’ouest, un artisan vint à sa rencontre pour se mettre à son service. Au souverain qui souhaitait connaitre son degré d’habileté, Yan Shi présenta un automate d’apparence humaine qui pouvait danser et chanter. Le merveilleux résidait tant à l’extérieur qu’à l’intérieur du robot : son fonctionnement dépendait d’organes internes comparables à ceux des êtres organiques. Le machin, ou la machine comme on voudra, se mouvait avec l’agilité égale d’une gymnaste, pouvant reproduire chaque flexion corporelle, mais aussi marcher en rythme, danser et chanter. Incroyable n’est-ce pas ? Trois millénaires avant le Figure 02 qui « danse et chante » dorénavant dans les manufactures BMW ou d'Optimus qui faisait fraichement le malin dans des cocktails californiens, sans se laisser duper par la fable, il faut noter l’extraordinaire vision prospective offerte dans cette histoire. Laissons donc le comment qui nous égarerait pour nous demander pourquoi.

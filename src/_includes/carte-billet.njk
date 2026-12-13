@@ -1,0 +1,6 @@
+<article class="carte-billet">
+  <p class="meta"><time datetime="{{ b.date | dateIso }}">{{ b.date | dateFr }}</time><span class="etiquette">{{ b.data.rubrique or "Article" }}</span></p>
+  <a class="vignette" href="{{ b.url }}" tabindex="-1" aria-hidden="true">{% if b.data.image %}<img src="{{ b.data.image }}" alt="" loading="lazy">{% endif %}</a>
+  <h2><a href="{{ b.url }}">{{ b.data.title }}</a></h2>
+  <p class="extrait">{{ b.templateContent | extrait(38) }} <a href="{{ b.url }}">Voir plus</a></p>
+</article>

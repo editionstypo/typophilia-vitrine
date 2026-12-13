@@ -23,6 +23,11 @@ content:
         label: Date de publication
         type: date
         required: true
+      - name: rubrique
+        label: Étiquette
+        type: select
+        options:
+          values: [Article, Évènement, Entretien, Portrait]
       - name: image
         label: Image d'illustration
         type: image
@@ -63,6 +68,9 @@ content:
               - name: format
                 label: Format (Broché, Kindle…)
                 type: string
+              - name: couverture
+                label: Couverture
+                type: image
 
   - name: pages
     label: Pages

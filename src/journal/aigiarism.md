@@ -2,6 +2,7 @@
 title: "AIgiarism"
 date: "2021-05-04"
 image: "/medias/WhatsApp-Image-2024-04-03-a-12.25.17_9bd53c73.jpg"
+rubrique: "Article"
 ---
 
 Voilà un néologisme doublé d’un anglicisme. Ce mot va décrire la prétention qu’une production assistée par une intelligence artificielle est nôtre. C’est autre chose que du plagiat en raison de la nature non-humaine du médium de production primaire. Ce mot peut décrire une action donc, en français pour le moment, il est possible de le conjuguer. En anglais le terme *plagiarism* est un nom. C’est une pratique. Je ne crois pas que l’on puisse dire « I’m plagiing dear ! » Shocking. Plagier est pourtant bien un verbe transitif du premier groupe en francophonie. Je plagie, tu plagies, *ielon* plagie etc. Les linguistes, j’imagine, sauraient mettre les termes idoines et savants sur ces différences.

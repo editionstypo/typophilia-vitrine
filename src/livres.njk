@@ -4,22 +4,14 @@ title: Livres
 description: "Les livres des Éditions TYPOPHILIA disponibles sur Amazon : la série L'Algonaute, le Field Recording Notebook et La Herse."
 permalink: /livres/
 ---
-<article class="texte large">
-  <h1>Livres</h1>
-  <p class="chapeau">Tous nos livres sont imprimés à la demande et vendus sur Amazon. Cliquez sur un titre pour ouvrir sa fiche.</p>
-  {% for g in livres.groupes %}
-  <section class="bloc">
-    <h2>{{ g.titre }}</h2>
-    {% if g.intro %}<p>{{ g.intro }}</p>{% endif %}
-    <ul class="grille">
-      {% for l in g.livres %}
-      <li class="carte">
-        <a href="{{ l.lien }}" rel="noopener">{{ l.titre }}</a>
-        {% if l.sousTitre %}<span>{{ l.sousTitre }}</span>{% endif %}
-        <span class="format">{{ l.format }} · Amazon</span>
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endfor %}
-</article>
+<h1 class="grand-titre">Livres</h1>
+<p class="chapeau centre">Tous nos livres sont imprimés à la demande et vendus sur Amazon. Cliquez sur un livre pour ouvrir sa fiche.</p>
+{% for g in livres.groupes %}
+<section class="bloc">
+  <h2 class="rubrique">{{ g.titre }}</h2>
+  {% if g.intro %}<p>{{ g.intro }}</p>{% endif %}
+  <ul class="rayon large">
+    {% for l in g.livres %}{% include "carte-livre.njk" %}{% endfor %}
+  </ul>
+</section>
+{% endfor %}

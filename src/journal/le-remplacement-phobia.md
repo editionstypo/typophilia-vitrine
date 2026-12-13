@@ -2,6 +2,7 @@
 title: "Phobia = phóbos + IA"
 date: "2024-02-13"
 image: "/medias/article-phobia.jpg"
+rubrique: "Article"
 ---
 
 Le remplacement terrifie. En grec ancien le mot remplacement pourrait être rendu par *μετάστασις*, métastase, c’est-à-dire « autre position » ou déplacement. Flippant.

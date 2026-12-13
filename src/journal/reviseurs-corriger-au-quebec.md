@@ -2,6 +2,7 @@
 title: "Réviseur·e — corriger au Québec"
 date: "2024-07-03"
 image: "/medias/reviseur-au-quebec.jpg"
+rubrique: "Article"
 ---
 
 *« Air Canada se plie à la Charte de la langue française », « Le Canadien National se conformera à la loi 96 sur le français », titraient quelques grands médias canadiens en mars 2023. Ce n’est pas au pays de Montesquieu, de Victor Hugo et de tant d’autres que les nouvelles d’un français conquérant font les grands titres de la presse.*

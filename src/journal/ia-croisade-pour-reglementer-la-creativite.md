@@ -2,6 +2,7 @@
 title: "Croisade pour réglementer la créativité ; rien de nouveau pour un artiste"
 date: "2024-09-24"
 image: "/medias/Article-Tim.jpg"
+rubrique: "Évènement"
 ---
 
 J’avais presque oublié mon ancienne alerte Google. Les notifications, généralement liées à des homonymes aux quatre coins du monde étaient routinières. Mais cette fois-ci, quelque chose clochait. Le courriel m’informait que mon travail artistique était au cœur d’un procès retentissant opposant Anthropic, un géant de l’IA, à des plaignants que je ne connais pas. Contre toute attente, je n’étais pas partie prenante mais cité comme référence. L’acte d’accusation dénigrait mes écrits, mis entre guillemets, en insinuant que l’utilisation d’outils d’IA, comme les générateurs de texte, disqualifiait mon statut d’auteur.

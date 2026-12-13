@@ -4,19 +4,61 @@
       "titre": "L'Algonaute",
       "intro": "Cinq nouvelles de science-fiction indépendantes, à lire dans l'ordre que l'on veut.",
       "livres": [
-        { "titre": "Le Comité", "sousTitre": "", "lien": "https://www.amazon.fr/dp/2959274288", "format": "Broché" },
-        { "titre": "Kosm 144", "sousTitre": "", "lien": "https://www.amazon.fr/dp/295927427X", "format": "Broché" },
-        { "titre": "Opération EZ-39", "sousTitre": "", "lien": "https://www.amazon.fr/dp/2959274253", "format": "Broché" },
-        { "titre": "La Mort de Marcius", "sousTitre": "Nouvelle de science-fiction", "lien": "https://www.amazon.fr/dp/B0HV977VFV", "format": "Kindle" },
-        { "titre": "Biomec", "sousTitre": "Nouvelle de science-fiction", "lien": "https://www.amazon.fr/dp/B0HV9F2TTQ", "format": "Kindle" }
+        {
+          "titre": "Le Comité",
+          "sousTitre": "",
+          "lien": "https://www.amazon.fr/dp/2959274288",
+          "format": "Broché",
+          "couverture": ""
+        },
+        {
+          "titre": "Kosm 144",
+          "sousTitre": "",
+          "lien": "https://www.amazon.fr/dp/295927427X",
+          "format": "Broché",
+          "couverture": ""
+        },
+        {
+          "titre": "Opération EZ-39",
+          "sousTitre": "",
+          "lien": "https://www.amazon.fr/dp/2959274253",
+          "format": "Broché",
+          "couverture": ""
+        },
+        {
+          "titre": "La Mort de Marcius",
+          "sousTitre": "Nouvelle de science-fiction",
+          "lien": "https://www.amazon.fr/dp/B0HV977VFV",
+          "format": "Kindle",
+          "couverture": ""
+        },
+        {
+          "titre": "Biomec",
+          "sousTitre": "Nouvelle de science-fiction",
+          "lien": "https://www.amazon.fr/dp/B0HV9F2TTQ",
+          "format": "Kindle",
+          "couverture": ""
+        }
       ]
     },
     {
       "titre": "Carnets et jeux",
       "intro": "",
       "livres": [
-        { "titre": "Field Recording Notebook", "sousTitre": "Le carnet archéo", "lien": "https://www.amazon.fr/dp/B0HMYLBVJY", "format": "Broché" },
-        { "titre": "La Herse", "sousTitre": "Mots croisés bibliques — 50 grilles pour lecteurs assidus de la Bible", "lien": "https://www.amazon.fr/dp/B0HVVCVWZ3", "format": "Broché" }
+        {
+          "titre": "Field Recording Notebook",
+          "sousTitre": "Le carnet archéo",
+          "lien": "https://www.amazon.fr/dp/B0HMYLBVJY",
+          "format": "Broché",
+          "couverture": ""
+        },
+        {
+          "titre": "La Herse",
+          "sousTitre": "Mots croisés bibliques — 50 grilles pour lecteurs assidus de la Bible",
+          "lien": "https://www.amazon.fr/dp/B0HVVCVWZ3",
+          "format": "Broché",
+          "couverture": ""
+        }
       ]
     }
   ]

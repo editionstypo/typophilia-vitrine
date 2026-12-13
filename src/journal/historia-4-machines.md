@@ -2,6 +2,7 @@
 title: "HistorIA #4"
 date: "2024-11-01"
 image: "/medias/Machine-dAnticythere-564081.jpg"
+rubrique: "Article"
 ---
 
 Qu’est-ce qu’une machine ? Pas seulement le féminin glorifié du péjoratif machin. On pourrait parler de grands concepteurs de mécaniques dans ce quatrième numéro d’HistorIA, Vitruve, Héron d’Alexandrie, Philon de Byzance (et ses servantes automatiques), Archimède et puis remonter jusque Thalès et Pythagore. À l’heure où l’on se demande si notre génération va voir l’émergence d’une super-intelligence, ce serait manquer le but parce que l’histoire des IA est d’abord celle des machines comme construction de nos représentations de notre raison.

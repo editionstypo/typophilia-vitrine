@@ -3,29 +3,19 @@ layout: base.njk
 title: Accueil
 description: "Éditions TYPOPHILIA : nouvelles de science-fiction, carnets et livres conçus avec l'IA, disponibles sur Amazon."
 ---
-<section class="ouverture">
-  <h1>Éditions TYPOPHILIA</h1>
-  <p class="chapeau">Maison d'édition indépendante. Des nouvelles de science-fiction, des carnets et des livres pensés avec l'intelligence artificielle, imprimés à la demande et disponibles sur Amazon.</p>
-  <p><a class="bouton" href="/livres/">Voir les livres</a></p>
-</section>
-
-<section class="bloc">
-  <h2>L'Algonaute</h2>
-  <p>{{ livres.groupes[0].intro }}</p>
-  <ul class="grille">
-    {% for l in livres.groupes[0].livres %}
-    <li class="carte"><a href="{{ l.lien }}" rel="noopener">{{ l.titre }}</a>{% if l.sousTitre %}<span>{{ l.sousTitre }}</span>{% endif %}</li>
+<div class="accueil">
+  <section class="colonne-livres">
+    <h2 class="titre-colonne"><a href="/livres/">Livres</a></h2>
+    {% for g in livres.groupes %}
+    <h3 class="rubrique">{{ g.titre }}</h3>
+    <ul class="rayon">
+      {% for l in g.livres %}{% include "carte-livre.njk" %}{% endfor %}
+    </ul>
     {% endfor %}
-  </ul>
-</section>
-
-<section class="bloc">
-  <h2>Journal•ia</h2>
-  <p>Le carnet de la maison : typographie, langue, édition et intelligence artificielle.</p>
-  <ul class="liste-billets">
-    {% for b in collections.billets | head(3) %}
-    <li><a href="{{ b.url }}">{{ b.data.title }}</a> <time datetime="{{ b.date | dateIso }}">{{ b.date | dateFr }}</time></li>
-    {% endfor %}
-  </ul>
-  <p><a href="/journalia/">Tous les billets →</a></p>
-</section>
+  </section>
+  <section class="colonne-articles">
+    <h2 class="titre-colonne"><a href="/journalia/">Articles</a></h2>
+    {% for b in collections.billets | head(4) %}{% include "carte-billet.njk" %}{% endfor %}
+    <p class="tout"><a href="/journalia/">Tous les articles →</a></p>
+  </section>
+</div>

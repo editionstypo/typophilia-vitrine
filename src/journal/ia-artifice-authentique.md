@@ -2,6 +2,7 @@
 title: "Artifices authentiques"
 date: "2024-06-24"
 image: "/medias/tim-boucher-appalachian-forest.jpg"
+rubrique: "Article"
 ---
 
 ## I

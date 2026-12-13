@@ -2,6 +2,7 @@
 title: "L’IArt de la guerre"
 date: "2024-09-08"
 image: "/medias/Article-Vlad-expo.jpg"
+rubrique: "Évènement"
 ---
 
 Les IA génératives continuent leur conquête du monde artistique. Alors qu'un procès pour violation de droits d’auteur, visant Anthropic s’ouvre en Californie, des collectifs artistiques s’associent à OpenAI pour créer des œuvres inédites. Ce paradoxe souligne à la fois les enjeux juridiques et les possibilités créatives offertes par l’IA. Tandis que les tribunaux tentent de définir les limites de l’utilisation de données pour entraîner les modèles d’IA, les artistes explorent de nouveaux territoires créatifs, repoussant les frontières de l’expression.

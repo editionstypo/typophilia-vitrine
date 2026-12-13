@@ -2,6 +2,7 @@
 title: "HistorIA #2"
 date: "2024-09-30"
 image: "/medias/Firefly-Antic-greek-temple-liminal-atmosphear-black-and-white-photo-20388.jpg"
+rubrique: "Article"
 ---
 
 Nous avons oublié comme la nature peut être rude, impitoyable. De tout temps et en tous lieux, le défrichage et la coupe réglée du sol cultivable a demandé une force manouvrière considérable. Ce besoin de domestiquer notre environnement explique en partie la coercition exercée par des humains sur d’autres, le servage, l’esclavage, le salariat. Si vous vouliez, jadis, défricher et dominer sur votre milieu tout en vous extrayant du labeur lourd, il vous fallait des esclaves, des êtres aliénés à votre volonté. Il faut réifier une créature sensible, ce qui pose de graves questions de conscience. Dès l’Antiquité le sujet est débattu. Aristote dans La Politique, Livre I, page 1253b :

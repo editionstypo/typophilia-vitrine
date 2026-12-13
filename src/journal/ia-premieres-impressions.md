@@ -2,6 +2,7 @@
 title: "Premières impressions"
 date: "2024-06-18"
 image: "/medias/4-3-Firefly-Forlorn-abandonned-industrial-wasteland-BW-photo-16-9-12801-1.jpg"
+rubrique: "Article"
 ---
 
 *Typophilia présente les premières impressions d'une correctrice sur une collection de textes générés par l’IA, traduits et corrigés avec soin. Découvrez les défis et les questionnements révélés par cette expérience unique en matière de littérature augmentée par la technologie.*

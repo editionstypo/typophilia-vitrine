@@ -6,6 +6,10 @@
   "courriel2": "epjd@typophilia.fr",
   "menu": [
     {
+      "titre": "Accueil",
+      "url": "/"
+    },
+    {
       "titre": "Livres",
       "url": "/livres/"
     },
@@ -14,7 +18,7 @@
       "url": "/journalia/"
     },
     {
-      "titre": "La maison",
+      "titre": "Typophilia",
       "url": "/edition-typophilia/"
     },
     {

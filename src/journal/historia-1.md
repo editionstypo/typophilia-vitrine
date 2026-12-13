@@ -2,6 +2,7 @@
 title: "HistorIA #1"
 date: "2024-09-15"
 image: "/medias/HistorIA-1.jpg"
+rubrique: "Article"
 ---
 
 Qui dit que la robotique et les IA génératives étaient des inventions modernes ? La source de l’automatisme jaillit des fondements mêmes de notre société occidentale, dans ses mythes fondateurs. En 1751 le médecin et linguiste Pierre Tarin donne dans l’Encyclopédie cette définition de l’automatisme : *« Se dit des mouvemens qui dépendent uniquement de la structure des corps, et sur lesquels la volonté n’a aucun pouvoir. »* Voilà c’est ça ! Les mouvements sur lesquels la volonté n’a aucun pouvoir. Ces mouvements, technologiques puis sociaux et sociétaux que nous désignons comme des « progrès » sont bien, au fond, des *révolutions*, dans son acception la plus simple, des mouvements en courbes fermées, autour d’un axe ou d’un point, réel ou fictif, dont le point de retour coïncide avec le point de départ.

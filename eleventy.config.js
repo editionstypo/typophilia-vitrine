@@ -17,6 +17,11 @@ export default function (eleventyConfig) {
     return `${x.getUTCDate()} ${mois[x.getUTCMonth()]} ${x.getUTCFullYear()}`;
   });
   eleventyConfig.addFilter("dateIso", (d) => new Date(d).toISOString().slice(0, 10));
+  eleventyConfig.addFilter("extrait", (html, n = 40) => {
+    const txt = String(html || "").replace(/<figure[\s\S]*?<\/figure>/g, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ").trim();
+    const mots = txt.split(" ");
+    return mots.length > n ? mots.slice(0, n).join(" ") + "…" : txt;
+  });
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   eleventyConfig.addFilter("annee", () => new Date().getFullYear());
 

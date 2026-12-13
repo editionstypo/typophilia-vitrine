@@ -12,10 +12,10 @@
 <body>
   <a class="evitement" href="#contenu">Aller au contenu</a>
   <header class="entete">
-    <a class="marque" href="/">TYPOPHILIA</a>
+    <a class="logo" href="/"><img src="/medias/typophilia-logo.png" width="240" height="174" alt="TYPOPHILIA, 1994"></a>
     <nav aria-label="Menu principal">
       <ul>
-        {% for l in site.menu %}<li><a href="{{ l.url }}"{% if page.url.startsWith(l.url) %} aria-current="page"{% endif %}>{{ l.titre }}</a></li>{% endfor %}
+        {% for l in site.menu %}<li><a href="{{ l.url }}"{% if page.url == l.url or (l.url != "/" and page.url.startsWith(l.url)) %} aria-current="page"{% endif %}>{{ l.titre }}</a></li>{% endfor %}
       </ul>
     </nav>
   </header>

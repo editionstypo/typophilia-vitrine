@@ -2,6 +2,7 @@
 title: "Toni Morrison : Le pouvoir de la parole féminine en littérature"
 date: "2024-08-23"
 image: "/medias/Illustration-article-Toni-Morrison.png"
+rubrique: "Portrait"
 ---
 
 En littérature, la parole féminine est une force de la nature. Puissante, résiliente et indomptable, elle brise les plafonds de verre qui limitent la pensée du lectorat et défie les idéologies rétrogrades qui tentent de la confiner à un rôle secondaire, passif.

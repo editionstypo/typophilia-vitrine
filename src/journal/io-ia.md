@@ -2,6 +2,7 @@
 title: "IO & IA"
 date: "2024-08-05"
 image: "/medias/Limiwall-IA-IO.jpg"
+rubrique: "Article"
 ---
 
 *L’écriture assistée par les intelligences artificielles impose la mutation du monde littéraire. Typophilia se positionne face à cette évolution en proposant une ligne éditoriale novatrice. Nous vous présentons nos deux labels : IA, pour les œuvres générées par des modèles de traitement du langage, et IO, pour celles créées par des auteures humaines.*
