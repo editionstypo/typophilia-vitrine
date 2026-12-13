@@ -5,39 +5,39 @@
       "intro": "Cinq nouvelles de science-fiction indépendantes, à lire dans l'ordre que l'on veut.",
       "livres": [
         {
-          "titre": "Le Comité",
-          "sousTitre": "",
-          "lien": "https://www.amazon.fr/dp/2959274288",
+          "titre": "Biomec",
+          "sousTitre": "Nouvelle de science-fiction",
+          "lien": "https://www.amazon.fr/dp/B0HV9F2TTQ",
           "format": "Broché · Kindle",
-          "couverture": ""
-        },
-        {
-          "titre": "Kosm 144",
-          "sousTitre": "",
-          "lien": "https://www.amazon.fr/dp/295927427X",
-          "format": "Broché · Kindle",
-          "couverture": ""
-        },
-        {
-          "titre": "Opération EZ-39",
-          "sousTitre": "",
-          "lien": "https://www.amazon.fr/dp/2959274253",
-          "format": "Broché · Kindle",
-          "couverture": ""
+          "couverture": "/medias/couverture-algonaute-biomec.jpg"
         },
         {
           "titre": "La Mort de Marcius",
           "sousTitre": "Nouvelle de science-fiction",
           "lien": "https://www.amazon.fr/dp/B0HV977VFV",
           "format": "Broché · Kindle",
-          "couverture": ""
+          "couverture": "/medias/couverture-algonaute-marcius.jpg"
         },
         {
-          "titre": "Biomec",
-          "sousTitre": "Nouvelle de science-fiction",
-          "lien": "https://www.amazon.fr/dp/B0HV9F2TTQ",
+          "titre": "Opération EZ-39",
+          "sousTitre": "",
+          "lien": "https://www.amazon.fr/dp/2959274253",
           "format": "Broché · Kindle",
-          "couverture": ""
+          "couverture": "/medias/couverture-algonaute-ez39.jpg"
+        },
+        {
+          "titre": "Kosm 144",
+          "sousTitre": "",
+          "lien": "https://www.amazon.fr/dp/295927427X",
+          "format": "Broché · Kindle",
+          "couverture": "/medias/couverture-algonaute-kosm144.jpg"
+        },
+        {
+          "titre": "Le Comité",
+          "sousTitre": "",
+          "lien": "https://www.amazon.fr/dp/2959274288",
+          "format": "Broché · Kindle",
+          "couverture": "/medias/couverture-algonaute-comite.jpg"
         }
       ]
     },
