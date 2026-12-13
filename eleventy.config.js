@@ -22,6 +22,8 @@ export default function (eleventyConfig) {
     const mots = txt.split(" ");
     return mots.length > n ? mots.slice(0, n).join(" ") + "…" : txt;
   });
+  const version = Date.now().toString(36);
+  eleventyConfig.addGlobalData("version", version);
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   eleventyConfig.addFilter("annee", () => new Date().getFullYear());
 
