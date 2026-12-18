@@ -6,6 +6,7 @@ permalink: /catalogue/
 ---
 <h1 class="grand-titre">Catalogue</h1>
 <p class="chapeau centre">Tous nos livres sont imprimés à la demande et vendus sur Amazon. Cliquez sur un livre pour ouvrir sa fiche.</p>
+{% set avecResume = true %}
 {% for g in livres.groupes %}
 <section class="bloc">
   <h2 class="rubrique">{{ g.titre }}</h2>
