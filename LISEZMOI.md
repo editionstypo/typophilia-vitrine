@@ -10,6 +10,7 @@ Site statique construit avec Eleventy, à partir de l'export WordPress du 13 dé
 - `src/medias/` : les images (reprises de la médiathèque WordPress, redimensionnées à 1600 px).
 - `.pages.yml` : la configuration de l'éditeur en ligne Pages CMS.
 - `.github/workflows/deploy.yml` : publication automatique sur GitHub Pages à chaque enregistrement.
+- `src/static/CNAME` : le domaine du site (typophilia.fr). Le domaine se règle aussi dans GitHub, Settings > Pages > Custom domain.
 
 ## Travailler en local
 
