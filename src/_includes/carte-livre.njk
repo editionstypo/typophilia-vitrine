@@ -4,5 +4,7 @@
     <span class="titre-livre">{{ l.titre }}</span>
   </a>
   {% if l.sousTitre %}<span class="sous-titre">{{ l.sousTitre }}</span>{% endif %}
+  {% if l.auteur %}<span class="auteur">{{ l.auteur }}</span>{% endif %}
+  {% if avecResume and l.resume %}<p class="resume">{{ l.resume }}</p>{% endif %}
   <span class="format">{{ l.format }} · Amazon</span>
 </li>

@@ -41,41 +41,63 @@ content:
     path: src/_data/livres.json
     fields:
       - name: groupes
-        label: Rubriques
+        label: Rubriques du catalogue
+        description: "Chaque rubrique (ex. : L'Algonaute) regroupe plusieurs livres. Pour ajouter un livre, ouvrez la rubrique puis cliquez sur « Ajouter » sous la liste des livres."
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.titre}"
         fields:
           - name: titre
             label: Nom de la rubrique
             type: string
+            required: true
           - name: intro
-            label: Présentation
+            label: Présentation de la rubrique
             type: text
           - name: livres
             label: Livres
             type: object
-            list: true
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.titre}"
             fields:
               - name: titre
                 label: Titre
                 type: string
+                required: true
               - name: sousTitre
                 label: Sous-titre
                 type: string
-              - name: lien
-                label: Lien Amazon
-                type: string
-              - name: format
-                label: Format (Broché, Kindle…)
+              - name: auteur
+                label: Auteur ou autrice
                 type: string
               - name: couverture
                 label: Couverture
+                description: "Image JPG ou PNG, au format portrait (environ 1000 px de haut suffit)."
                 type: image
+              - name: resume
+                label: Résumé
+                description: "Quelques lignes, affichées sur la page Catalogue."
+                type: text
+              - name: lien
+                label: Lien Amazon
+                description: "Copiez l'adresse de la fiche Amazon, par exemple https://www.amazon.fr/dp/B0HV9F2TTQ"
+                type: string
+                required: true
+              - name: format
+                label: Formats
+                description: "Par exemple : Broché · Kindle"
+                type: string
+                default: "Broché · Kindle"
 
   - name: pages
     label: Pages
     type: collection
     path: src
+    subfolders: false
     fields:
       - name: title
         label: Titre
