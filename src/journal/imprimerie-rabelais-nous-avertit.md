@@ -1,10 +1,9 @@
 ---
-title: "Rabelais nous avertit : une erreur typographique peut tuer"
-date: "2021-05-04"
-image: "/medias/rabelais.jpg"
-rubrique: "Évènement"
+title: "Rabelais nous avertit : une erreur typographique peut\_tuer"
+date: 2024-01-04
+rubrique: Évènement
+image: /medias/rabelais.jpg
 ---
-
 Quand en 1512, Rabelais édite l’*Hippocratis ac Galeni libri aliquot,*il avertit dans sa préface : « Dans les livres de médecine, toute faute est un véritable sacrilège. Une seule syllabe en moins ou en plus, voire un accent changé ou mal placé, livre à la mort bien des milliers d’hommes… ». Le grand humaniste se décharge-t-il simplement de ses responsabilités par un avertissement au lecteur ? Ou peut-être mettait-il en garde son imprimeur, le prestigieux Sébastien Gryphe ? Pas du tout. En vérité c’est Rabelais lui-même qui se chargea de la lecture, de la traduction (du ionien) et de la correction  des *Aphorismes d’Hippocrate*puis de l’*Art médical de Galien.*En qualité de médecin et d’humaniste, François Rabelais devient éditeur d’ouvrages scientifiques et intègre l’entourage de Sébastien Gryphe alors spécialisé dans l’impression de ce type d’ouvrages ; les livres spécialisés qui incluent des textes traduits ou rapportés et composés dans les langues originales, le grec par exemple, nécessitent des caractères différents du latin, des compositions et des corrections spécialisées. Il se trouve que Sébastien Gryphe, fils d’imprimeur, personnage de grande culture, exégète de sa profession et des idées qu’elle transporte, constitue autour de lui une véritable cour humaniste et emploie comme correcteurs et éditeurs, Jacopo Sadoleto, François Rabelais ou Étienne Dolet.  
 Dans ce monde de l’incarnation des idées et de la « fabrication du multiple », la nécessité d’une transmission exacte se fait dorénavant impérieuse. Il ne faudrait surtout pas distribuer un manuel de chirurgie qui dirait « …et trancher l’aorte » pour « …épancher l’aorte ». Rabelais en disant qu’un accent peut coûter la vie à des milliers d’humains fait peut-être de sa précision un Gargantua de perfectionnisme mais conservons la formule : une erreur typographique peut tuer. Mais comment ?
 
