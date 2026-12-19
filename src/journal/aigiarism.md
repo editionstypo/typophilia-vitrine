@@ -1,10 +1,9 @@
 ---
-title: "AIgiarism"
-date: "2021-05-04"
-image: "/medias/WhatsApp-Image-2024-04-03-a-12.25.17_9bd53c73.jpg"
-rubrique: "Article"
+title: AIgiarism
+date: 2024-01-23
+rubrique: Article
+image: /medias/WhatsApp-Image-2024-04-03-a-12.25.17_9bd53c73.jpg
 ---
-
 Voilà un néologisme doublé d’un anglicisme. Ce mot va décrire la prétention qu’une production assistée par une intelligence artificielle est nôtre. C’est autre chose que du plagiat en raison de la nature non-humaine du médium de production primaire. Ce mot peut décrire une action donc, en français pour le moment, il est possible de le conjuguer. En anglais le terme *plagiarism* est un nom. C’est une pratique. Je ne crois pas que l’on puisse dire « I’m plagiing dear ! » Shocking. Plagier est pourtant bien un verbe transitif du premier groupe en francophonie. Je plagie, tu plagies, *ielon* plagie etc. Les linguistes, j’imagine, sauraient mettre les termes idoines et savants sur ces différences.
 
 Est-ce que *AIgiarism* deviendra, lui aussi, un verbe transitif du premier groupe ? J’AIgiarie, tu AIgiaries, elle AIgiarie. Avec le « I » cap on est limite *one two three viva l’Algérie !* Non il y a un truc qui colle pas. Nous y sommes cependant. Les cas vont apparaître les uns après les autres. Les tribunaux vont légiférer, tôt ou tard, et des jurisprudences apparaîtront. Quel sera le délit ? Les Chaldéens croyaient que, tant qu’une chose n’a pas reçu son nom, elle n’a pas d’existence. Avoir une appellation, une orthographe, c’est être.
