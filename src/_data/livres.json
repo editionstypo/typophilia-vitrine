@@ -6,35 +6,30 @@
       "livres": [
         {
           "titre": "Biomec",
-          "sousTitre": "",
           "lien": "https://www.amazon.fr/dp/B0HV9F2TTQ",
           "format": "Broché · Kindle",
           "couverture": "/medias/couverture-algonaute-biomec.jpg"
         },
         {
           "titre": "La Mort de Marcius",
-          "sousTitre": "",
           "lien": "https://www.amazon.fr/dp/B0HV977VFV",
           "format": "Broché · Kindle",
           "couverture": "/medias/couverture-algonaute-marcius.jpg"
         },
         {
           "titre": "Opération EZ-39",
-          "sousTitre": "",
           "lien": "https://www.amazon.fr/dp/2959274253",
           "format": "Broché · Kindle",
           "couverture": "/medias/couverture-algonaute-ez39.jpg"
         },
         {
           "titre": "Kosm 144",
-          "sousTitre": "",
           "lien": "https://www.amazon.fr/dp/295927427X",
           "format": "Broché · Kindle",
           "couverture": "/medias/couverture-algonaute-kosm144.jpg"
         },
         {
           "titre": "Le Comité",
-          "sousTitre": "",
           "lien": "https://www.amazon.fr/dp/2959274288",
           "format": "Broché · Kindle",
           "couverture": "/medias/couverture-algonaute-comite.jpg"
@@ -43,7 +38,6 @@
     },
     {
       "titre": "Carnets et jeux",
-      "intro": "",
       "livres": [
         {
           "titre": "Field Recording Notebook",
@@ -58,6 +52,17 @@
           "lien": "https://www.amazon.fr/dp/B0HVVCVWZ3",
           "format": "Broché",
           "couverture": "/medias/couverture-la-herse.jpg"
+        }
+      ]
+    },
+    {
+      "titre": "Romans",
+      "livres": [
+        {
+          "titre": "1919 - R.I.P",
+          "lien": "https://www.amazon.fr/dp/B0HWT9356N/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=33A23DN7MB81P&dib=eyJ2IjoiMSJ9.nFkX21H3ggsBAwYSQQLYbQ.cSfBeePOW73zplTfDwTMVMQKhioM5HXcRffLYj7bEeA&dib_tag=se&keywords=1919+-+r.i.p&qid=1797669062&sprefix=1919+-+r.i.p%2Caps%2C259&sr=8-1",
+          "format": "Broché",
+          "couverture": "/medias/RIP-1919.jpg"
         }
       ]
     }
