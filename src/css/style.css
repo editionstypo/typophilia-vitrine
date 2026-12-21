@@ -48,6 +48,8 @@ h1, h2, h3 { line-height: 1.15; }
 .titre-livre { font-weight: 700; font-size: 1.05rem; line-height: 1.25; }
 .livre a:hover .titre-livre { text-decoration: underline; }
 .sous-titre { font-size: .85rem; color: #333; line-height: 1.35; }
+.auteur { font-size: .85rem; font-style: italic; color: #333; }
+.resume { font-size: .85rem; line-height: 1.45; margin: .3rem 0; }
 .format { font-size: .72rem; color: var(--gris); text-transform: uppercase; letter-spacing: .08em; }
 
 /* Billets en cartes */
