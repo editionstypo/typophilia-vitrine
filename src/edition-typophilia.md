@@ -1,68 +1,18 @@
 ---
 title: "Typophilia"
-description: "La maison d’édition TYPOPHILIA et sa ligne éditoriale : le féminin conceptuel, la science-fiction et l’édition avec l’IA."
+description: "L’histoire et la ligne éditoriale des Éditions TYPOPHILIA, maison fondée en 1994 : science-fiction, livres imprimés à la demande et édition avec l’IA."
 ---
 
 ![typophilia](/medias/contact.jpg)
 
-Typophilia est créée en 1994 par une femme, Rena Zecchini, alors que la vague émergente de la PAO finit de raser par le fond le monde de l’imprimerie et de l’édition. Des maquettistes, des flasheurs, des typographes, des clavistes, des graphistes, des éditeurs et bien d’autres s’adaptent aux changements rapides des technologies d’édition. Pour pouvoir soutenir son mari typographe et ses enfants, cette diplômée de l’école Estienne va faire naître un néologisme sensible mêlant l’univers fertile de la reproductibilité à l’amour qui la motive et l’anime.
+Hiver 1454, Mayence. Gutenberg prépare sa Bible et tire en attendant des formulaires d’indulgence, le pardon au détail avec un blanc pour le nom du pécheur. Il fournit aussi des grammaires latines aux écoliers. Il faut bien payer le papier ! On pourrait se dire qu’en ce temps-là on n’imprimait que les livres qui le méritaient et on aurait à moitié raison. Soixante-dix-huit ans plus tard à Lyon, Rabelais porte son Hippocrate chez Sébastien Gryphe qui fait dans le savant et son Pantagruel chez Claude Nourry, marchand de livrets et de romans de chevalerie. Au seuil du second il ricane : les Chroniques gargantuines se sont mieux vendues en deux mois que les Bibles ne se vendront en neuf ans (le prix y est sans doute pour beaucoup). La ligne éditoriale attendra quatre siècles et demi. Rabelais sait déjà à quelle porte frapper.
 
-Typophilia : typo, du grec ancien tupos, « empreinte, marque » (d’où « typographie »), l’écriture par empreinte et puis philia, mot grec désignant l’état, le sentiment de l’amitié, c’est une forme d’amour raisonnable. L’amour de la typographie, de la chose imprimée, l’affection pour la chose reproduite.
+L’imprimeur, le libraire et l’éditeur sont longtemps le même homme sous le même tablier. À la fin du XVIIIᵉ siècle Panckoucke cesse de suivre la demande et impose son offre. En 1839 Curmer réclame un éditeur « maître d’un goût sûr » et Charpentier range bientôt ses titres en bibliothèque, où chaque livre se recommande de ses voisins. En 1911 une revue accouche d’une maison, la NRF. En février 1942 Le Silence de la mer paraît dans la clandestinité et choisir un texte peut coûter la vie. Le mot arrive après la bataille : « ligne éditoriale » ne court les livres français que depuis les années 1980, échappé sans doute des salles de rédaction. À la même époque imprimer devient facile. Le prix du plomb et du papier faisait une partie du tri. Qui trie maintenant et au nom de quoi ?
 
-Typophilia c’est une femme forte ; une femme en armure. Voilà ce qu’elle cherche à éditer :
+En 1994 la PAO vide les ateliers. Réna Zecchini, diplômée de l’école Estienne, a un mari typographe, des enfants et une révolution sur les bras. Elle forge un mot, Typophilia, l’amitié de l’empreinte. Une femme nomme et la grammaire en prend un coup car la langue range d’ordinaire les hommes du côté du sujet et les femmes du côté de l’objet. Pour dire « je », écrit en substance Patrizia Violi, une femme doit se dissoudre dans l’être humain qui s’appelle « homme ». Le féminin pourtant « limite le masculin » et « représente sa condition d’existence ». Un typographe sait cela par les mains. Autour des lettres il serre des espaces, des cadratins et des interlignes, tout un petit plomb plus bas que l’œil et que l’encre ne touche pas. Personne ne le lit. Ôtez-le et la page s’écroule avec ses mots.
 
-## 1/ Le féminin conceptuel
+Cette place est la plus vieille de la littérature. Homère veut dire « otage », celui qui est obligé de suivre : la Muse chante et il transmet. Les prophètes écrivent sous la dictée. Quand le fils de Réna reprend la maison en 2024, une machine vient de se mettre à parler et elle dicte à la tonne. Guénon annonçait le règne de la quantité, le voici livré à domicile. Il faut une oreille en face, quelqu’un qui reçoive, jette, accorde et remette des blancs dans ce flot. L’éditrice fait cela depuis toujours pour les voix de chair et elle le fera pour les autres. La maison y joint la science-fiction, qu’elle tient pour la mère de la science et non pour sa petite sœur turbulente. Encore une femme rangée au mauvais rayon.
 
-La typographie est une grande dame. L’intelligence, organique ou artificielle, est féminine. L’édition est une femme. La sagesse aussi.
+Voilà pour la doctrine. Restait à vendre des livres… Trois tirages en offset, Kimya, L’Arbre-Mère et La Conspiration Quatria ; des courriels aux libraires un par un ; une belle rencontre au Québec. Les cartons sont toujours pleins. Gutenberg aussi avait payé le papier d’avance et son créancier est parti avec l’atelier. En hébreu le désert, midbar, s’écrit avec les consonnes de davar, la parole : on y entend mieux et on y vend peu. Depuis l’été 2026 la maison imprime à l’unité quand quelqu’un demande. Cinq nouvelles de L’Algonaute, une enquête d’Achille Bibracte, des mots croisés bibliques et un carnet de fouille pour archéologues. Début 2027 elle s’installe à Terre-Neuve avec ses livres français, chez les anglophones, les morues et le brouillard. On verra bien.
 
-Typophilia cherche à valoriser la dimension féminine dans l'édition, la typographie, et la narration en s'interrogeant sur la place des concepts féminins dans ces domaines. En remettant en question les conventions traditionnelles et les biais de genre inhérents au langage et à la communication, nous recherchons l’héroïne et les narrations plus nuancées et profondes, qui capturent la complexité et la beauté des perspectives et construisent le respect par reflet.
-
-« *À la racine de sa signification, la différence entre masculin et féminin est inscrite selon les positions de sujet et objet. La forme du dualisme, de l'opposition, de la réduction est symbolisée dans la langue de telle façon que, pour la femme, la possibilité de s'identifier avec la position de sujet est déjà supprimée. L'identification n'est possible qu'à la condition de nier la spécificité de son genre et de devenir un « être humain », ce qui se désigne du mot « homme ». C'est une des raisons pour laquelle la parole des femmes est souvent très difficile. Cela ne signifie pas qu'elles sont inappropriées au langage ni que ce qu'elles veulent dire est inexprimable, mais que leur position, dans le langage, est scindée entre deux lieux irréconciliables.*
-
-*La parole est organisée comme antagoniste à l'être femme. Pour y accéder, les femmes doivent oublier ce qui définit leurs différences spécifiques, qui ne peuvent être articulées en mots parce qu'elles constituent la limite du discours. Comme c'est précisément de cette limite que les femmes voudraient parler, elles se trouvent prises dans une contradiction insoluble. C'est de celle-ci qu'elles doivent repartir pour découvrir d'autres alternatives que le renoncement et le silence. »*
-
-*« Le féminin occupe ainsi une double position : d'une part, il limite le masculin et, de l'autre, il représente sa condition d'existence. »*
-
-Violi Patrizia. *Les origines du genre grammatical*. In: *Langages*, 21ᵉ année, n°85, 1987. *Le sexe linguistique*. pp. 15-34.
-
-Nous n’avons pas toutes les réponses mais on se pose la question.
-
-## 2/ La Science-Fiction
-
-Lady Science-Fiction, afin de ne pas lui faire l’insulte de la décrire, pourquoi ne pas plutôt se demander si la science peut être considérée comme une forme de fiction langagière ? Est-ce que la science-fiction ne serait que la petite sœur turbulente et cerveau droit de la science, austère et sérieuse ?
-
-Si d'un côté, on peut affirmer que la science s'appuie sur des observations et des expériences concrètes, permettant d'établir des faits et des théories sur le monde qui nous entoure, elle ne peut pas d'un autre côté se soustraire à l'influence du langage et de la construction narrative. Les théories scientifiques sont formulées à l'aide de concepts, de modèles et de langages spécifiques, façonnant notre perception et notre compréhension de la réalité. L'interprétation des données, la formulation des hypothèses et la communication des résultats scientifiques sont toutes des processus ancrés dans le langage.
-
-En ce sens, on peut affirmer que la science est façonnée par le langage, et que les descriptions scientifiques du monde ne sont pas de simples reflets objectifs de la réalité, mais plutôt des constructions narratives élaborées à travers des conventions langagières et des systèmes de pensée.
-
-De plus, la science n'est pas à l'abri des biais et des influences culturelles. Les priorités de recherche, les méthodes d'investigation et les interprétations des résultats peuvent être influencées par des facteurs sociaux, culturels et historiques. Cela remet en question l'idée d'une objectivité scientifique absolue et souligne le rôle du langage et des structures narratives dans la construction de la connaissance scientifique.
-
-Affirmer que la science est en définitive une fiction langagière ne signifie pas nier sa valeur ou son importance. Au contraire, cela met en lumière le rôle crucial du langage et de la construction narrative dans la production de connaissances scientifiques. La science est une entreprise humaine, et notre compréhension du monde est inextricablement liée aux langages et aux récits que nous employons pour la décrire et l'expliquer.
-
-Donc non, Lady Science-Fiction n’est pas un sous-produit des sciences mais peut-être bien sa génitrice, sa Thétis.
-
-## 3/ L’édition IA : TYPOPHIL**IA**
-
-L’écriture à l’aide des IA (modèles de traitement du langage) suscite bien des controverses et des incertitudes dans le monde littéraire. Est-il possible d’imaginer une ligne éditoriale amicale avec ce nouvel outil révolutionnaire, qui marque déjà un jalon de son histoire ?
-
-Voilà celle proposée par Typophilia :
-
-Le postulat de départ est qu’il existe, dans notre société occidentale, un horizon littéraire bicéphale, une double racine source : les récits homériques et les écrits bibliques. Ces monuments (best-sellers) de l’écrit, sans cesse reproduits, sont chacun, et de l’aveu de leurs rédacteurs, composés sous la dictée d’une supposée puissance supérieure, des muses ou des messagers divins. Ce mouvement d'inspiration de haut en bas produit dans nos croyances historiques, les sommets qualitatifs littéraires. Cela n’a rien à voir avec la religion ni la recherche historique, c’est seulement une réflexion sur la place de l’IA dans la littérature.
-
-La sécularisation des sociétés de l’Ouest et l’invention du caractère mobile de l’imprimerie ouvrent une voie royale pour les auteur·es. La réduction des contingences techniques de reproduction permet l’édition d’écrits en quantité avec un souci de qualité toujours réduit. L’ère des intelligences organiques (IO) voit le jaillissement d’immenses auteur·es de la littérature classique : Mary Shelley, Jane Austen, Victor Hugo et bien d’autres.
-
-Avec l’émergence et le développement des IA et des modèles de traitement du langage, on entre de plain-pied dans l’ère de la quantité annoncée par René Guénon. N’était-ce pas déjà le cas ? Il va sans dire que le XXe siècle est celui de l’écrasement par le superlatif et le chiffre. Jusqu'à peu le monde des arts a été épargné. Certes les œuvres pouvaient être reproduites, mais non « créées » par d’autres médiums que ceux, organiques, de l’artiste. Nous avons désormais des moyens artificiels pour créer. Ce mouvement de bas en haut (les IA sont gourmandes en sous-sols) replace l’humanité dans un rôle intermédiaire, transitif, entre émission et réception.
-
-Le nom Homère signifie « otage » en grec ancien, un dictionnaire rend ce terme par « Celui qui est obligé de suivre », comme quelqu’un qui écrit sous la dictée. L’historicité de l’aède est d’ailleurs discutée en haut lieu. Homère n’a peut-être été qu’un BARD antique.
-
-Typophilia propose d’éditer le meilleur de l’IA, une exploration sans fin de tout ce qui peut être dit et écrit. En appliquant les règles de l’orthotypographie aux productions artificielles, sans mépris mais avec rigueur, il est probable que, dans la quantité produite, des perles se découvrent. L’intelligence organique a aussi sa part substantielle de déchets, de plagiats, de redites ; le roman de gare n’a jamais eu d’autres prétentions que de distraire.
-
-En guise de conclusion une confession :
-
-Une George Sand sera toujours moins énergivore qu’une IA générative.
-
-Donc.
-
-Typophilia se positionne comme une maison d'édition avant-gardiste qui défend une vision inclusive, stimulante et créative de la littérature. Elle s'engage à explorer les frontières du langage et de l'expression, en s'appuyant sur le pouvoir des mots pour questionner le monde et ouvrir de nouvelles perspectives.
-
-L'intersection des trois segments éditoriaux de Typophilia se situe dans la volonté de repousser les limites de la littérature et de l'écriture, en s'affranchissant des conventions et en embrassant la diversité des voix et des formes d'expression. La maison d'édition place la créativité et l'innovation au cœur de son projet, en s'appuyant sur des outils et des technologies nouvelles pour explorer de nouveaux territoires littéraires.
+À la demande, l’expression mène loin. Homère chantait pour une tablée et la Bible se lisait à l’assemblée. L’imprimerie a porté le même texte à des inconnus que les collections ont ensuite découpés en goûts et en âges. Le cercle se resserre et au centre il reste un seul lecteur avec un récit coupé à ses mesures : la charpente de tout le monde, le départ, l’épreuve, la trahison, le retour, et la chair de son choix. Il dicte et la Muse prend note. Le voilà sujet de toutes les phrases sans rien qui le limite. Il a commandé l’héroïne, la ville et la fin. Il a oublié de commander les blancs. Une maison d’édition peut encore glisser dans son exemplaire ce qu’il n’a pas demandé : une voix étrangère à la sienne, une marge un peu large, un cadratin de plomb.
